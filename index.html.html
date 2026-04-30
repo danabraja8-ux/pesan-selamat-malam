@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pesan Malam</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 16px;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom, #ff9ecf, #ff6fa5);
+      color: #fff0f5;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh; /* fix: avoid overflow on small screens */
+    }
+
+    .card {
+      position: relative;
+      z-index: 1; /* keep above hearts */
+      width: 100%;
+      max-width: 640px;
+      background: rgba(255, 255, 255, 0.18);
+      padding: 24px;
+      border-radius: 20px;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 10px 30px rgba(255,105,180,0.35);
+      line-height: 1.7;
+    }
+
+    h1 {
+      text-align: center;
+      margin: 0 0 16px;
+      font-size: 22px;
+    }
+
+    p { margin: 0 0 12px; }
+
+    .closing {
+      margin-top: 16px;
+      text-align: right;
+      font-style: italic;
+    }
+
+    /* hearts layer */
+    .hearts {
+      position: fixed; /* fix: cover viewport reliably */
+      inset: 0;        /* shorthand for top/left/right/bottom: 0 */
+      overflow: hidden;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .heart {
+      position: absolute;
+      bottom: -10vh; /* start just below viewport */
+      animation: float 8s linear infinite; /* a bit slower for smoother feel */
+      font-size: 20px;
+      will-change: transform, opacity;
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-120vh) scale(1.6);
+        opacity: 0;
+      }
+    }
+
+    /* small screens */
+    @media (max-width: 480px) {
+      h1 { font-size: 20px; }
+      .card { padding: 18px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="hearts" aria-hidden="true">
+    <div class="heart" style="left:10%; animation-delay:0s;">💗</div>
+    <div class="heart" style="left:25%; animation-delay:2s;">💖</div>
+    <div class="heart" style="left:40%; animation-delay:4s;">💕</div>
+    <div class="heart" style="left:60%; animation-delay:1s;">💘</div>
+    <div class="heart" style="left:75%; animation-delay:3s;">💞</div>
+    <div class="heart" style="left:90%; animation-delay:5s;">💓</div>
+  </div>
+
+  <div class="card">
+    <h1>Selamat Malam, Chloee yang sangat cantikk dan menggemaskan iniiii 💕</h1>
+
+    <p>Apa kabar hari ini? Semoga selalu bahagia ya. Ini hari terakhir di bulan April jadi gw bikin lebih niat lagi. Seperti yang lu bilang tadi kalau bulan ini banyak hal yang bikin ga enak, semoga di bulan Mei hari-hari lu jadi lebih ringan dan lebih berwarna—kalau masih kurang warna, mungkin kurang gw hehe. Makasih ya atas hari ini juga, gw seneng banget. Apapun itu, makasihhh 💖</p>
+
+    <p>Kalau butuh tempat cerita, ada gw. Mungkin lu belum sepenuhnya percaya—gapapa, biar gw yang percaya sama lu duluan 💗<br>
+    Sebenernya tuh gw nggak mau milih peminatan Mat, Fisika, Kimia, TIK. Yang pengen gw pilih itu elu… tapi namanya nggak ada di opsi, jadi ya mau gimana lagi 😅💞<br>
+    Kadang gue mikir, dari sekian banyak hal yang bisa bikin hari gue berubah, yang paling sederhana itu cuma satu: lo. Cara lo ngomong, cara lo ketawa—hal kecil yang mungkin biasa buat lo, di mata gue beda.
+    Gw tau ini masih pertemanan, tapi tiap hari selalu ada alasan baru buat senyum—dan anehnya, hampir semuanya ada hubungannya sama lo. Kalau suatu hari lo capek atau dunia lagi nggak berpihak, inget aja: ada gue yang selalu seneng denger cerita lo, sekecil apa pun itu. 💘</p>
+
+    <p>Doa gw juga ga pernah berubah… 💕<br>
+    semoga lu selalu dijaga, 💓<br>
+    dikuatin di setiap capek lu, 💗<br>
+    dan kalau boleh jujur… 💖<br>
+    semoga lu suka balik sama gw. Mungkin kedengeran mustahil, tapi ya siapa tahu—kalau Tuhan berkehendak. Amin 💞</p>
+
+    <p>Udah ya untuk hari ini, tetep semangat… 💘<br>
+    kalau dunia lagi berat, inget aja masih ada gw di sini. 💗</p>
+
+    <p class="closing">Selamat malam versi gw, Chloeeee. Mimpi indahhhhh 💕</p>
+  </div>
+
+</body>
+</html>
